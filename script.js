@@ -22,7 +22,7 @@ if (footerContent && savedData) {
     footerContent.appendChild(infoParagraph);
 }
 
-// 2. Відображення коментарів з JSONPlaceholder
+// 2. Відображення коментарів
 async function loadEmployerReviews() {
     try {
         const response = await fetch('https://jsonplaceholder.typicode.com/posts/15/comments');
